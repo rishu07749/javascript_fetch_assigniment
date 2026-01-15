@@ -64,7 +64,7 @@ function DisplayData(arr){
 function pagination(total,limit,quaryParms){
     let totalData=total;
 let limitedData=limit;
-let noOfButton=Math.ceil(totalData/limit)
+let noOfButton=Math.ceil(totalData/limitedData)
 let pag=document.getElementById("pagination")
 pag.innerHTML=""
 for(let i=1;i<=noOfButton;i++){
